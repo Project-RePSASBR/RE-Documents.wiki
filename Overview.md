@@ -10,9 +10,9 @@ As of today, the game is still played by various means within a small niche grou
 
 ## About RePSASBR
 **RePSASBR** (where Re stands for Reverse) is a passion project born within All-Stars Awakened currently led by 3 people:
-* **Cri4Key**
-* **ps_chap**
-* **headshothermal**
+* [**Cri4Key**](https://github.com/Cri4Key)
+* [**ps_chap**](https://github.com/pschap)
+* [**headshothermal**](https://github.com/headshothermal)
 
 As the game is niche and uses the proprietary engine **BluePoint Engine** it doesn't really have any sort of modding scene aside some earlier findings in the past years. This project aims to use reverse engineering and understand how PSASBR works with the finality of understanding the game inner workings and develop tools and material that will allow to mod the game in different ways like playing hidden/disabled modes, changing balance patches, cheats, custom content and more.
 
